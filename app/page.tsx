@@ -18,7 +18,7 @@ export default function Home() {
   const [done, setDone] = useState(false);
   const [theme, setTheme] = useState<"light" | "dark">("light");
 
-  const backendBaseUrl ="https://red-smoke-cfdc.aboodymaji.workers.dev";
+  const backendBaseUrl ="https://social-downloader-backend.onrender.com";
 
   // Fetch video details
   const fetchInfo = async () => {
